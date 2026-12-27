@@ -44,15 +44,24 @@ Cada pessoa usa a **própria conta**. Ninguém precisa passar a senha da conta p
 2. O Windows pode mostrar **"O Windows protegeu o computador"**. Isso acontece porque o instalador não tem
    assinatura digital, que é paga. Se você baixou desta página, clique em **Mais informações** e em
    **Executar assim mesmo**.
-3. O app abre já na tela de **Configurações**.
+3. O app abre com um **assistente**, que mostra um passo por vez.
 4. Se o Windows perguntar sobre o **firewall**, permita o acesso.
 
-## Passo 4: configurar (os dois)
+## Passo 4: conectar com o assistente (os dois)
 
-1. No alto das Configurações aparece **Seu IP do Tailscale**, um número que começa com `100.`. Mande o seu para
-   a outra pessoa.
-2. Combinem uma **senha com 12 caracteres ou mais**, criada só para o app. Não usem a senha de outra conta.
-3. Preencham assim:
+O assistente repete as instruções do passo 2. Como vocês já fizeram, é só confirmar.
+
+1. **Pessoa A:** escolha **Eu crio o convite** e clique em **Já mandei o link**. Copie o código que começa com
+   `TELA1` e mande para a Pessoa B, em conversa privada. Ele contém a senha de vocês.
+2. **Pessoa B:** escolha **Meu amigo cria** e clique em **Já aceitei**. Cole o código e clique em **Continuar**.
+   Depois copie o seu IP e mande para a Pessoa A.
+3. **Pessoa A:** cole o IP da Pessoa B e clique em **Conectar**.
+
+<details>
+<summary>Prefere configurar manualmente?</summary>
+
+No assistente, clique em **Prefiro configurar manualmente**. Combinem uma senha com 12 caracteres ou mais, criada
+só para o app, e preencham assim:
 
 | Campo | Pessoa A | Pessoa B |
 |---|---|---|
@@ -60,9 +69,11 @@ Cada pessoa usa a **própria conta**. Ninguém precisa passar a senha da conta p
 | IP do Tailscale do seu amigo | IP da Pessoa B | IP da Pessoa A |
 | Senha combinada | a mesma senha | a mesma senha |
 
-4. Cliquem em **Salvar e conectar**.
+O seu IP aparece no alto da mesma tela.
 
-Quando aparecer **Conectado ao seu amigo**, está pronto.
+</details>
+
+Quando aparecer **Pronto, vocês estão conectados!**, acabou.
 
 ## Como usar
 
@@ -88,8 +99,9 @@ para instalar.
 |---|---|
 | **O Tailscale está desligado** | Abra o Tailscale e confira se está conectado à sua conta |
 | **Procurando o PC do seu amigo…** e não sai disso | A Pessoa A precisa estar com o app aberto e o Tailscale ligado. Confiram também o convite (passo 2), o IP digitado e o firewall no PC dela |
-| **Esperando seu amigo entrar…** e não sai disso | A Pessoa B precisa estar com o app aberto. Confiram se cada um escolheu uma opção diferente no passo 4 |
+| **Esperando seu amigo entrar…** e não sai disso | A Pessoa B precisa estar com o app aberto. Confiram se cada um escolheu uma opção diferente nas Configurações |
 | **O PC do seu amigo não reconhece o seu IP** | A Pessoa A deve conferir o IP da Pessoa B nas Configurações |
+| **Código inválido ou incompleto** | Copie de novo a mensagem inteira que a Pessoa A mandou |
 | **Senha diferente** | Digitem a senha de novo nos dois PCs. Maiúsculas e minúsculas contam |
 | **Muitas senhas erradas** | Corrijam a senha e esperem 5 minutos |
 | **via servidor do Tailscale (mais lento)** | Funciona, mas pode travar. Use *1080p, 30 fps* |
@@ -97,7 +109,7 @@ para instalar.
 | Parou de conectar depois de uns meses | O Tailscale pede novo login de tempos em tempos (180 dias, por padrão). Entre de novo na sua conta |
 
 **O IP da Pessoa A não funciona?** Em casos raros, ele aparece diferente para a Pessoa B. Ela deve clicar no
-ícone do Tailscale, procurar o PC da Pessoa A e usar o IP que aparece ali.
+ícone do Tailscale, procurar o PC da Pessoa A e colocar o IP que aparece ali nas Configurações.
 
 ## Segurança
 
